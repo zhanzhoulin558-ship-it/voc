@@ -1,0 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap');
+body { font-family: 'Inter', 'Noto Sans TC', sans-serif; background-color: #F8FAFC; color: #1E293B; }
+.option-btn { transition: all 0.15s ease; }
+.option-btn:hover:not(:disabled) { transform: translateY(-1px); border-color: #3B82F6; background-color: #EFF6FF; }
+.tab-active { background-color: #1B365D; color: #FFFFFF; }
